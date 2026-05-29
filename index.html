@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><link rel="stylesheet" href="./css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HJYS Detallitos — Ramos de rosas, girasoles, chocolates, desayunos sorpresa y regalos personalizados en Ibagué. Entregas a domicilio el mismo día.">
+  <meta name="keywords" content="ramos de rosas, girasoles, chocolates, desayunos sorpresa, peluches, regalos personalizados, Ibagué, Colombia">
+  <meta name="author" content="HJYS Detallitos">
+  <meta property="og:title" content="HJYS Detallitos — Regalos que enamoran">
+  <meta property="og:description" content="Ramos, chocolates, desayunos sorpresa y regalos únicos. Hacemos latir corazones en Ibagué.">
+  <meta property="og:type" content="website">
+  <title>HJYS Detallitos — Regalos que enamoran</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ── Loader ───────────────────────────────────────────────── -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-logo">HJ<span>Y</span>S</div>
+  <div class="loader-bar"></div>
+</div>
+
+<!-- ── Custom Cursor ────────────────────────────────────────── -->
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ── WhatsApp Flotante ────────────────────────────────────── -->
+<a href="https://wa.me/573185887065?text=¡Hola!%20Me%20interesa%20hacer%20un%20pedido%20en%20HJYS%20Detallitos%20💐"
+   target="_blank" rel="noopener"
+   class="wa-float-btn"
+   aria-label="Contactar por WhatsApp">
+  <div class="wa-pulse" aria-hidden="true"></div>
+  <div class="wa-float-pulse" aria-hidden="true"></div>
+  <span class="wa-float-label">¡Pide aquí!</span>
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+<!-- ── Navbar ────────────────────────────────────────────────── -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+  <a href="#inicio" class="nav-logo" aria-label="HJYS Detallitos inicio">
+    HJ<span class="accent">Y</span>S
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="#catalogo">Catálogo</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#opiniones">Opiniones</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/573185887065?text=Hola!%20Quiero%20hacer%20un%20pedido"
+     target="_blank" rel="noopener"
+     class="nav-cta-btn">
+    Pedir Ahora
+  </a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="nav-mobile" id="mobileMenu" role="dialog" aria-label="Menú móvil">
+  <ul role="list">
+    <li><a href="#catalogo">Catálogo</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#opiniones">Opiniones</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/573185887065?text=Hola!%20Quiero%20hacer%20un%20pedido"
+     target="_blank" rel="noopener"
+     class="nav-mobile-cta">
+    Pedir por WhatsApp →
+  </a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────── -->
+<section class="hero" id="inicio" aria-label="Bienvenida">
+  <!-- Columna izquierda: contenido -->
+  <div class="hero-content">
+    <span class="hero-eyebrow">HJYS Detallitos — Regalos Premium</span>
+    <h1 class="hero-title">
+      Convertimos momentos<br>en recuerdos<br><em>inolvidables</em>
+    </h1>
+    <p class="hero-sub">
+      Cada flor tiene una historia. Cada detalle cuenta.<br>
+      Diseñamos experiencias únicas que hablan por tu corazón.
+    </p>
+    <div class="hero-actions">
+      <a href="#productos" class="btn-primary">
+        Explorar Catálogo
+      </a>
+      <a href="https://wa.me/573185887065?text=Hola!%20Quiero%20un%20pedido%20personalizado"
+         target="_blank" rel="noopener"
+         class="btn-ghost">
+        Pedido personalizado
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num"><sup>+</sup>500</div>
+        <div class="stat-label">Clientes felices</div>
+      </div>
+      <div>
+        <div class="stat-num"><sup>+</sup>3</div>
+        <div class="stat-label">Años de experiencia</div>
+      </div>
+      <div>
+        <div class="stat-num">★ 5.0</div>
+        <div class="stat-label">Calificación promedio</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Columna derecha: mosaico fotográfico -->
+  <div class="hero-visual" aria-hidden="true">
+    <div class="hero-mosaic">
+      <div class="hero-tile"></div>
+      <div class="hero-tile"></div>
+      <div class="hero-tile"></div>
+    </div>
+    <div class="hero-visual-overlay"></div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="hero-scroll-indicator" aria-hidden="true">
+    <div class="scroll-track"></div>
+    <span class="scroll-text">Explorar</span>
+  </div>
+</section>
+
+<!-- ── Marquee ────────────────────────────────────────────────── -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-inner">
+    <span class="marquee-item">Ramos de Rosas</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Girasoles Premium</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Chocolates Artesanales</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Desayunos Sorpresa</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Regalos Personalizados</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Entregas a Domicilio</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Peluches & Detalles</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Cajas Decoradas</span><span class="marquee-sep">✦</span>
+    <!-- Duplicado para loop perfecto -->
+    <span class="marquee-item">Ramos de Rosas</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Girasoles Premium</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Chocolates Artesanales</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Desayunos Sorpresa</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Regalos Personalizados</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Entregas a Domicilio</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Peluches & Detalles</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Cajas Decoradas</span><span class="marquee-sep">✦</span>
+  </div>
+</div>
+
+<!-- ── Categorías ─────────────────────────────────────────────── -->
+<section class="section" id="catalogo" aria-labelledby="cat-title">
+  <div class="section-header reveal">
+    <span class="section-label">Nuestras Colecciones</span>
+    <h2 class="section-title" id="cat-title">
+      Todo lo que necesitas<br>para <em>sorprender con amor</em>
+    </h2>
+    <p class="section-sub">
+      Seleccionamos los mejores productos para que cada detalle sea perfecto
+    </p>
+  </div>
+
+  <div class="cat-grid" role="list">
+    <!-- Cada cat-card filtra la sección de productos -->
+    <div class="cat-card reveal reveal-d1" role="listitem">
+      <div class="cat-img-bg" style="background-image:url('images/ramogrande2.jpg')"></div>
+      <div class="cat-overlay"></div>
+      <div class="cat-label">
+        <h3>Ramos de Rosas</h3>
+        <span>Colección premium</span>
+      </div>
+      <button class="cat-filter-btn" data-cat="rosas" aria-label="Ver ramos de rosas">
+        Ver colección →
+      </button>
+    </div>
+
+    <div class="cat-card reveal reveal-d2" role="listitem">
+      <div class="cat-img-bg" style="background-image:url('images/tresgirasoles.jpg')"></div>
+      <div class="cat-overlay"></div>
+      <div class="cat-label">
+        <h3>Girasoles & Flores</h3>
+        <span>Frescura natural</span>
+      </div>
+      <button class="cat-filter-btn" data-cat="flores" aria-label="Ver girasoles y flores">
+        Ver colección →
+      </button>
+    </div>
+
+    <div class="cat-card reveal reveal-d3" role="listitem">
+      <div class="cat-img-bg" style="background-image:url('images/chocolatehombre.jpg')"></div>
+      <div class="cat-overlay"></div>
+      <div class="cat-label">
+        <h3>Chocolates</h3>
+        <span>Artesanales & selectos</span>
+      </div>
+      <button class="cat-filter-btn" data-cat="personalizados" aria-label="Ver chocolates">
+        Ver colección →
+      </button>
+    </div>
+
+    <div class="cat-card reveal reveal-d4" role="listitem">
+      <div class="cat-img-bg" style="background-image:url('images/desayuno5.jpg')"></div>
+      <div class="cat-overlay"></div>
+      <div class="cat-label">
+        <h3>Desayunos Sorpresa</h3>
+        <span>Con entrega a domicilio</span>
+      </div>
+      <button class="cat-filter-btn" data-cat="desayunos" aria-label="Ver desayunos sorpresa">
+        Ver colección →
+      </button>
+    </div>
+
+    <div class="cat-card reveal" role="listitem">
+      <div class="cat-img-bg" style="background-image:url('images/cajadecorada.jpg')"></div>
+      <div class="cat-overlay"></div>
+      <div class="cat-label">
+        <h3>Regalos Personalizados</h3>
+        <span>Únicos e irrepetibles</span>
+      </div>
+      <button class="cat-filter-btn" data-cat="personalizados" aria-label="Ver regalos personalizados">
+        Ver colección →
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ── Promo Banner ───────────────────────────────────────────── -->
+<section class="promo-section" aria-label="Promociones especiales">
+  <div class="reveal">
+    <span class="promo-badge">Ofertas especiales</span>
+    <h2 class="promo-title">
+      Celebra con<br><em>más amor</em><br>por menos
+    </h2>
+    <p class="promo-desc">
+      Aprovecha nuestras promociones exclusivas para fechas especiales.
+      Porque cada momento merece ser extraordinario.
+    </p>
+    <a href="https://wa.me/573185887065?text=Hola!%20Quiero%20conocer%20las%20promociones%20especiales"
+       target="_blank" rel="noopener"
+       class="btn-primary-light">
+      Ver Promociones
+    </a>
+  </div>
+
+  <div class="promo-cards reveal">
+    <div class="promo-card">
+      <div class="promo-icon" aria-hidden="true">💝</div>
+      <div class="promo-info">
+        <h4>Pack San Valentín Premium</h4>
+        <p>Rosas + chocolates + tarjeta personalizada</p>
+      </div>
+      <div class="promo-badge-pill">-20%</div>
+    </div>
+    <div class="promo-card">
+      <div class="promo-icon" aria-hidden="true">🌹</div>
+      <div class="promo-info">
+        <h4>Docena de Rosas + Peluche</h4>
+        <p>El clásico que nunca falla, presentación elegante</p>
+      </div>
+      <div class="promo-badge-pill">-15%</div>
+    </div>
+    <div class="promo-card">
+      <div class="promo-icon" aria-hidden="true">🍳</div>
+      <div class="promo-info">
+        <h4>Desayuno Sorpresa Deluxe</h4>
+        <p>Con flores, globos y dedicatoria a domicilio</p>
+      </div>
+      <div class="promo-badge-pill">-25%</div>
+    </div>
+    <div class="promo-card">
+      <div class="promo-icon" aria-hidden="true">🎁</div>
+      <div class="promo-info">
+        <h4>Caja Regalo Personalizada</h4>
+        <p>Diseñada a tu medida con mensaje especial</p>
+      </div>
+      <div class="promo-badge-pill">Nuevo</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Productos ──────────────────────────────────────────────── -->
+<section class="section products-section" id="productos" aria-labelledby="prod-title">
+  <div class="section-header reveal">
+    <span class="section-label">Productos Destacados</span>
+    <h2 class="section-title" id="prod-title">
+      Nuestros más<br><em>pedidos</em>
+    </h2>
+  </div>
+
+  <!-- Tabs de filtro -->
+  <div class="products-tabs reveal" role="tablist" aria-label="Filtrar productos">
+    <button class="tab-btn active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+    <button class="tab-btn" data-filter="rosas" role="tab" aria-selected="false">Rosas</button>
+    <button class="tab-btn" data-filter="flores" role="tab" aria-selected="false">Flores</button>
+    <button class="tab-btn" data-filter="desayunos" role="tab" aria-selected="false">Desayunos</button>
+    <button class="tab-btn" data-filter="personalizados" role="tab" aria-selected="false">Personalizados</button>
+  </div>
+
+  <!-- Grid generado por JS -->
+  <div class="products-grid" id="productsGrid" role="list" aria-label="Catálogo de productos">
+    <!-- Las tarjetas se generan dinámicamente via script.js -->
+  </div>
+</section>
+
+<!-- ── Nosotros ───────────────────────────────────────────────── -->
+<section class="about-section" id="nosotros" aria-labelledby="about-title">
+  <div class="about-visual reveal">
+    <div class="about-img-main"></div>
+    <div class="about-img-accent"></div>
+    <div class="about-float-badge">
+      <strong>+500</strong>
+      <small>Momentos creados</small>
+    </div>
+  </div>
+
+  <div class="about-content reveal">
+    <span class="section-label">Sobre HJYS Detallitos</span>
+    <h2 class="section-title" id="about-title">
+      Nacimos para hacer<br><em>latir corazones</em>
+    </h2>
+    <p class="about-text">
+      Somos un equipo apasionado por crear experiencias que transforman momentos ordinarios en
+      recuerdos extraordinarios. Cada arreglo, cada caja, cada detalle está diseñado con amor
+      y dedicación para que la persona que lo reciba sienta algo único e irrepetible.
+      <br><br>
+      Trabajamos con flores de primera calidad, chocolates artesanales y productos cuidadosamente
+      seleccionados para garantizar que cada pedido sea perfecto.
+    </p>
+
+    <ul class="features-list" role="list">
+      <li class="feature-item">
+        <div class="feat-icon" aria-hidden="true">🌸</div>
+        <div class="feat-text">
+          <h4>Flores de primera calidad</h4>
+          <p>Trabajamos con flores frescas de temporada para garantizar la mejor presentación en cada arreglo.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <div class="feat-icon" aria-hidden="true">✨</div>
+        <div class="feat-text">
+          <h4>Personalización total</h4>
+          <p>Cada pedido se diseña según tus preferencias. Nada es estándar, todo es especial.</p>
+        </div>
+      </li>
+      <li class="feature-item">
+        <div class="feat-icon" aria-hidden="true">🚀</div>
+        <div class="feat-text">
+          <h4>Entrega el mismo día</h4>
+          <p>Pedidos con entrega garantizada el mismo día en toda la ciudad de Ibagué.</p>
+        </div>
+      </li>
+    </ul>
+
+    <a href="https://wa.me/573185887065?text=Hola!%20Me%20gustaría%20hacer%20un%20pedido%20personalizado"
+       target="_blank" rel="noopener"
+       class="btn-dark">
+      Crear mi pedido ✦
+    </a>
+  </div>
+</section>
+
+<!-- ── Testimoniales ──────────────────────────────────────────── -->
+<section class="section testimonials-section" id="opiniones" aria-labelledby="testi-title">
+  <div class="section-header reveal">
+    <span class="section-label">Opiniones</span>
+    <h2 class="section-title" id="testi-title">
+      Lo que dicen<br>nuestros <em>clientes</em>
+    </h2>
+    <p class="section-sub">Personas que ya vivieron la experiencia HJYS Detallitos</p>
+  </div>
+
+  <div class="testi-grid" role="list">
+    <article class="testi-card reveal reveal-d1" role="listitem">
+      <div class="testi-big-quote" aria-hidden="true">"</div>
+      <div class="testi-stars" aria-label="5 estrellas">
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span>
+      </div>
+      <p class="testi-text">Mi novio me envió el ramo con chocolates y fue el momento más emotivo de mi vida. La presentación era increíblemente elegante y las flores olían divino.</p>
+      <div class="testi-author">
+        <div class="testi-avatar" role="img" aria-label="Valentina M."></div>
+        <div>
+          <div class="testi-name">Valentina M.</div>
+          <div class="testi-role">Cliente verificada</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="testi-card reveal reveal-d2" role="listitem">
+      <div class="testi-big-quote" aria-hidden="true">"</div>
+      <div class="testi-stars" aria-label="5 estrellas">
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span>
+      </div>
+      <p class="testi-text">El desayuno sorpresa fue perfecto. Llegó a tiempo, todo estaba fresco y la presentación hizo llorar de la emoción a mi esposa. Los volvería a contratar mil veces.</p>
+      <div class="testi-author">
+        <div class="testi-avatar" role="img" aria-label="Carlos R."></div>
+        <div>
+          <div class="testi-name">Carlos R.</div>
+          <div class="testi-role">Cliente verificado</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="testi-card reveal reveal-d3" role="listitem">
+      <div class="testi-big-quote" aria-hidden="true">"</div>
+      <div class="testi-stars" aria-label="5 estrellas">
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span>
+      </div>
+      <p class="testi-text">Pedí el kit completo para el cumpleaños de mi mamá y quedó absolutamente hermoso. El servicio al cliente es excelente y respondieron súper rápido por WhatsApp.</p>
+      <div class="testi-author">
+        <div class="testi-avatar" role="img" aria-label="Sofía L."></div>
+        <div>
+          <div class="testi-name">Sofía L.</div>
+          <div class="testi-role">Cliente verificada</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="testi-card reveal reveal-d1" role="listitem">
+      <div class="testi-big-quote" aria-hidden="true">"</div>
+      <div class="testi-stars" aria-label="5 estrellas">
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span>
+      </div>
+      <p class="testi-text">La caja personalizada es simplemente mágica. La diseñaron exactamente como yo quería. Calidad excepcional y entrega puntual. ¡100% recomendados!</p>
+      <div class="testi-author">
+        <div class="testi-avatar" role="img" aria-label="Andrés P."></div>
+        <div>
+          <div class="testi-name">Andrés P.</div>
+          <div class="testi-role">Cliente verificado</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="testi-card reveal reveal-d2" role="listitem">
+      <div class="testi-big-quote" aria-hidden="true">"</div>
+      <div class="testi-stars" aria-label="5 estrellas">
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span>
+      </div>
+      <p class="testi-text">Usé HJYS Detallitos para pedirle matrimonio a mi novia y todo fue perfecto. Los ramos, la decoración, los chocolates... Ella dijo que sí y parte del mérito es de ustedes.</p>
+      <div class="testi-author">
+        <div class="testi-avatar" role="img" aria-label="Daniela F."></div>
+        <div>
+          <div class="testi-name">Daniela F.</div>
+          <div class="testi-role">Cliente verificada</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="testi-card reveal reveal-d3" role="listitem">
+      <div class="testi-big-quote" aria-hidden="true">"</div>
+      <div class="testi-stars" aria-label="5 estrellas">
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+        <span class="star" aria-hidden="true">★</span>
+      </div>
+      <p class="testi-text">Ya soy cliente frecuente. Cada mes pido algo para mi pareja y cada vez quedan más sorprendidos. La atención personalizada y la creatividad de los arreglos es inigualable.</p>
+      <div class="testi-author">
+        <div class="testi-avatar" role="img" aria-label="Miguel A."></div>
+        <div>
+          <div class="testi-name">Miguel A.</div>
+          <div class="testi-role">Cliente verificado</div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ── Galería ────────────────────────────────────────────────── -->
+<section class="gallery-section" id="galeria" aria-labelledby="gallery-title">
+  <div class="gallery-header reveal">
+    <div class="gallery-handle">
+      <div class="gallery-icon" aria-hidden="true">📸</div>
+      <div class="gallery-info">
+        <h3 id="gallery-title">@hjysdetallitos</h3>
+        <p>Síguenos en Instagram</p>
+      </div>
+    </div>
+    <button class="btn-follow"
+            onclick="window.open('https://instagram.com/hjysdetallitos','_blank')"
+            aria-label="Seguir en Instagram">
+      Seguir en Instagram
+    </button>
+  </div>
+  <div class="gallery-grid reveal" role="list" aria-label="Galería de productos">
+    <div class="gallery-item" role="listitem" aria-label="Ramo de rosas"></div>
+    <div class="gallery-item" role="listitem" aria-label="Girasoles"></div>
+    <div class="gallery-item" role="listitem" aria-label="Chocolates"></div>
+    <div class="gallery-item" role="listitem" aria-label="Caja decorada para mamá"></div>
+    <div class="gallery-item" role="listitem" aria-label="Peluche policía"></div>
+    <div class="gallery-item" role="listitem" aria-label="Botiquín de amor"></div>
+  </div>
+</section>
+
+<!-- ── Footer ────────────────────────────────────────────────── -->
+<footer id="contacto" role="contentinfo">
+  <div class="footer-grid">
+    <!-- Brand -->
+    <div>
+      <span class="footer-logo">HJ<span class="accent">Y</span>S Detallitos</span>
+      <p class="footer-desc">
+        Convertimos momentos ordinarios en recuerdos eternos.
+        Rosas, girasoles, chocolates y regalos que hablan por tu corazón.
+      </p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Instagram" title="Instagram">📷</a>
+        <a href="#" class="social-link" aria-label="Facebook" title="Facebook">📘</a>
+        <a href="#" class="social-link" aria-label="TikTok" title="TikTok">🎵</a>
+        <a href="https://wa.me/573185887065"
+           target="_blank" rel="noopener"
+           class="social-link" aria-label="WhatsApp" title="WhatsApp">💬</a>
+      </div>
+    </div>
+
+    <!-- Categorías -->
+    <div class="footer-col">
+      <h4>Categorías</h4>
+      <ul class="footer-links" role="list">
+        <li><a href="#productos">Ramos de Rosas</a></li>
+        <li><a href="#productos">Girasoles & Flores</a></li>
+        <li><a href="#productos">Chocolates</a></li>
+        <li><a href="#productos">Desayunos Sorpresa</a></li>
+        <li><a href="#productos">Regalos Personalizados</a></li>
+        <li><a href="#productos">Peluches</a></li>
+      </ul>
+    </div>
+
+    <!-- Info -->
+    <div class="footer-col">
+      <h4>Información</h4>
+      <ul class="footer-links" role="list">
+        <li><a href="#nosotros">Sobre Nosotros</a></li>
+        <li><a href="#catalogo">Cómo Pedir</a></li>
+        <li><a href="#contacto">Zona de Entregas</a></li>
+        <li><a href="#contacto">Política de Cambios</a></li>
+        <li><a href="#opiniones">Preguntas Frecuentes</a></li>
+      </ul>
+    </div>
+
+    <!-- Contacto -->
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <address class="footer-contact" style="font-style:normal;">
+        <div class="contact-row">
+          <span class="contact-icon" aria-hidden="true">📱</span>
+          <span class="contact-text">+57 318 588 7065<br>WhatsApp disponible todos los días</span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-icon" aria-hidden="true">📍</span>
+          <span class="contact-text">Ibagué, Tolima — Colombia<br>Entregas a domicilio</span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-icon" aria-hidden="true">🕐</span>
+          <span class="contact-text">Lun–Dom: 7:00am – 9:00pm<br>Pedidos urgentes con disponibilidad</span>
+        </div>
+      </address>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 HJYS Detallitos — Todos los derechos reservados</p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="#">Privacidad</a>
+      <a href="#">Términos</a>
+      <a href="#">Cookies</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- ── Modal de Producto ──────────────────────────────────────── -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalName">
+  <div class="modal">
+    <!-- Imagen -->
+    <div class="modal-img" id="modalImg" role="img" aria-label="Imagen del producto"></div>
+
+    <!-- Contenido -->
+    <div class="modal-content">
+      <button class="modal-close-x" id="modalCloseX" aria-label="Cerrar">×</button>
+      <span class="modal-category" id="modalCat"></span>
+      <h2 class="modal-name" id="modalName"></h2>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-price" id="modalPrice"></div>
+      <div class="modal-actions">
+        <a href="#"
+           target="_blank" rel="noopener"
+           class="btn-wa-modal"
+           id="modalWaBtn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+          Pedir por WhatsApp
+        </a>
+        <button class="btn-close-modal" id="modalClose" aria-label="Cerrar">
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Script ─────────────────────────────────────────────────── -->
+<script src="./js/script.js"></script>
+</body>
+</html>
