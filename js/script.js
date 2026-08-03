@@ -215,6 +215,18 @@ const PRODUCTS = [
     imageSrc: 'images/botiquin1.jpg',
     desc: 'Kit de amor en caja tipo botiquín: chocolates, notas, dulces y detalles que curan el corazón. Regalo original y creativo.',
     waMsg: 'Hola! Quiero el Botiquín de Amor ❤️ — $35.000 COP'
+  },
+  {
+    id: 11,
+    name: '🎓Regalo Graduacion',
+    category: 'personalizados',
+    badge: '',
+    badgeClass: '',
+    price: 35000,
+    image: 'p8',
+    imageSrc: 'images/cajadecorada.jpg',
+    desc: 'Kit de amor en caja tipo botiquín: chocolates, notas, dulces y detalles que curan el corazón. Regalo original y creativo.',
+    waMsg: 'Hola! Quiero el Regalo de Graduación 🎓 — $35.000 COP'
   }
 ];
 
