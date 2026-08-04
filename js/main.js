@@ -23,7 +23,7 @@ const products = [
   ['ramogrande1.jpg', 'Ramo grande', 'Flores protagonistas para una sorpresa inolvidable.'],
   ['ramogrande2.jpg', 'Ramo grande especial', 'Una creación floral hecha para impresionar.'],
   ['ramocumple.jpg', 'Ramo de cumpleaños', 'La manera más bonita de decir: feliz vuelta al sol.'],
-  ['ramocumple2.jpg', 'Cumpleaños especial', 'Color, alegría y un mensaje preparado para celebrar.'],
+  ['florypeluche.jpeg', 'Cumpleaños especial', 'Color, alegría y un mensaje preparado para celebrar.'],
   ['rosascorazon.jpg', 'Corazón de rosas', 'Un mensaje de amor que no necesita explicación.'],
   ['coraznflores.jpg', 'Corazón floral', 'Flores y detalles para una ocasión muy especial.'],
   ['rosa.jpg', 'Rosa especial', 'Un gesto delicado que se queda en la memoria.'],
@@ -31,7 +31,6 @@ const products = [
   ['girasolpequeño.jpg', 'Girasol pequeño', 'Una sorpresa sencilla, cálida y llena de luz.'],
   ['girasol grande.jpg', 'Girasol grande', 'Una pieza vibrante para iluminar el día de alguien.'],
   ['cajadecorada.jpg', 'Caja decorada', 'Un detalle personalizado listo para emocionar.'],
-  ['cajadecorada2.jpg', 'Caja decorada especial', 'Una presentación que convierte el regalo en experiencia.'],
   ['cajamadre.jpg', 'Detalle para mamá', 'Gracias, amor y flores en una sola sorpresa.'],
   ['regalo.png', 'Regalo personalizado', 'Una idea única creada especialmente para esa persona.'],
   ['sixpack.jpeg', 'Six pack sorpresa', 'Un detalle original para celebrar a su manera.'],
@@ -40,14 +39,11 @@ const products = [
   ['botiquin1.jpg', 'Botiquín de amor', 'Un regalo creativo preparado para cuidar y sonreír.'],
   ['desayuno.jpg', 'Desayuno sorpresa', 'Empieza su día con una razón extra para sonreír.'],
   ['desayuno2.jpg', 'Desayuno especial', 'Buenos días convertidos en un recuerdo precioso.'],
-  ['desayuno3.jpg', 'Desayuno personalizado', 'Sabores, flores y mensajes hechos a su medida.'],
-  ['desayuno4.jpg', 'Desayuno floral', 'Una mañana bonita comienza con un detalle así.'],
   ['desayuno5.jpg', 'Desayuno premium', 'Una experiencia completa para celebrar desde temprano.'],
   ['felizcumple3.jpg', 'Feliz cumpleaños', 'Todo listo para celebrar su día como se merece.'],
   ['detalle1.webp', 'Detalle HJ&S', 'Una sorpresa preparada para crear un momento especial.'],
   ['flor1.jpg', 'Arreglo floral', 'Flores frescas combinadas con delicadeza.'],
-  ['flor2.jpg', 'Arreglo floral especial', 'Un diseño natural hecho para sorprender.'],
-  ['flor3.jpg', 'Flores para regalar', 'Un detalle elegante que habla desde el corazón.']
+  ['ramo grande.jpeg', 'Arreglo floral especial', 'Un diseño natural hecho para sorprender.'],
 ];
 
 const productGrid = document.querySelector('.product-grid');
