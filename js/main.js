@@ -44,6 +44,7 @@ const products = [
   ['detalle1.webp', 'Detalle HJ&S', 'Una sorpresa preparada para crear un momento especial.'],
   ['flor1.jpg', 'Arreglo floral', 'Flores frescas combinadas con delicadeza.'],
   ['ramo grande.jpeg', 'Arreglo floral especial', 'Un diseño natural hecho para sorprender.'],
+  ['caja10razones.jpg', 'caja 10 razones para amarte', 'Un diseño hecho para sorprender.']
 ];
 
 const productGrid = document.querySelector('.product-grid');
